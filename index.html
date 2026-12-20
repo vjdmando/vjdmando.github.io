@@ -19,8 +19,9 @@
 
 <header class="hero" id="top"><div class="wrap hgrid">
 <div>
-<p class="eyebrow">Ingénieure Excellence Opérationnelle · Lean Six Sigma Black Belt</p>
+<p class="eyebrow">Bonjour 👋, je suis</p>
 <h1>Vitinie Jespère <span>Deborah MANDO</span></h1>
+<p class="typed">Ingénieure <b id="typed">Excellence Opérationnelle</b><i class="caret"></i></p>
 <p class="lead">J'aide les sites industriels à produire mieux : moins de gaspillage, des standards clairs, des indicateurs suivis chaque jour et des équipes impliquées.</p>
 <div class="btns"><a class="btn p" href="#services">Découvrir mes services</a><a class="btn s" href="#contact">Prendre contact</a></div>
 <ul class="badges"><li>Black Belt Lean Six Sigma</li><li>Mastère Spécialisé CESI</li><li>Rennes · mobilité nationale</li></ul>
@@ -29,10 +30,10 @@
 </div></header>
 
 <section class="band"><div class="wrap stats">
-<div><b>130</b><span>chantiers 5S pilotés</span></div>
-<div><b>5 454</b><span>mesures analysées en DMAIC</span></div>
+<div><b data-n="130">130</b><span>chantiers 5S pilotés</span></div>
+<div><b data-n="5454">5 454</b><span>mesures analysées en DMAIC</span></div>
 <div><b>30 → 15 min</b><span>de nettoyage (gain estimé)</span></div>
-<div><b>2018</b><span>premières expériences terrain</span></div>
+<div><b data-n="11">11</b><span>projets présentés sur ce site</span></div>
 </div></section>
 
 <section id="services"><div class="wrap">
@@ -79,12 +80,13 @@
 <a href="https://www.linkedin.com/in/vitinie-jesp%C3%A8re-deborah-mando-8463221b9" target="_blank" rel="noopener"><small>LinkedIn</small>Vitinie Jespère Deborah MANDO</a>
 <span><small>Localisation</small>Rennes · mobilité nationale</span>
 </div></div>
-<form id="cf" novalidate>
-<label for="fn">Nom</label><input id="fn" required>
-<label for="fe">E-mail</label><input id="fe" type="email" required>
-<label for="fs">Objet</label><select id="fs"><option>Proposition de poste</option><option>Projet d'amélioration continue</option><option>Méthodes / industrialisation</option><option>Maintenance industrielle</option><option>Autre demande</option></select>
-<label for="fm">Message</label><textarea id="fm" rows="5" required></textarea>
-<p id="ferr" class="err" aria-live="polite"></p>
+<form id="cf" action="https://formsubmit.co/deborahmando@gmail.com" method="POST" novalidate>
+<input type="hidden" name="_subject" value="Nouveau message depuis vjdmando.github.io"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="text" name="_honey" style="display:none">
+<label for="fn">Nom</label><input id="fn" name="Nom" required>
+<label for="fe">E-mail</label><input id="fe" name="email" type="email" required>
+<label for="fs">Objet</label><select id="fs" name="Objet"><option>Proposition de poste</option><option>Projet d'amélioration continue</option><option>Méthodes / industrialisation</option><option>Maintenance industrielle</option><option>Autre demande</option></select>
+<label for="fm">Message</label><textarea id="fm" name="Message" rows="5" required></textarea>
+<p id="ferr" class="err" aria-live="polite"></p><p id="fok" class="ok" aria-live="polite"></p>
 <button class="btn p" type="submit">Envoyer le message</button>
 </form>
 </div></section>
@@ -92,6 +94,8 @@
 <footer><div class="wrap fgrid"><div><b>Vitinie Jespère Deborah MANDO</b><br>Ingénieure Excellence Opérationnelle · Lean Six Sigma Black Belt</div><div>© 2026 · Rennes, France</div></div></footer>
 
 <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mbox"><button class="mclose" aria-label="Fermer">×</button><div id="mc"></div></div></div>
+<a class="wa" href="https://wa.me/33744189567?text=Bonjour%20Deborah%2C%20j%27ai%20vu%20votre%20site%20et%20je%20souhaite%20%C3%A9changer%20avec%20vous." target="_blank" rel="noopener" aria-label="Me contacter sur WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6.1 6.1 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<button class="top" aria-label="Revenir en haut">↑</button>
 <div id="lb"><img alt=""></div>
 <script src="app.js"></script>
 </body>
