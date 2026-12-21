@@ -56,5 +56,5 @@ document.querySelectorAll('section .wrap > *, .card, .stats > div').forEach(el=>
 new MutationObserver(()=>rea.querySelectorAll('.item').forEach(el=>el.classList.add('in'))).observe(rea,{childList:true});
 const cio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;cio.unobserve(x.target);const el=x.target,t=+el.dataset.n,t0=performance.now();if(still)return;(function step(now){const p=Math.min(1,(now-t0)/1400);el.textContent=Math.round(t*(1-Math.pow(1-p,3))).toLocaleString('fr-FR');if(p<1)requestAnimationFrame(step);})(t0);}),{threshold:.6});
 document.querySelectorAll('[data-n]').forEach(el=>cio.observe(el));
-const top=document.querySelector('.top');addEventListener('scroll',()=>top.classList.toggle('on',scrollY>700));top.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+const topBtn=document.querySelector('.top');addEventListener('scroll',()=>topBtn.classList.toggle('on',scrollY>700));topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 (function(){const m=location.hash.match(/^#projet-(.+)$/);if(!m)return;const i=R.findIndex(r=>r.k===m[1]);if(i<0)return;document.getElementById('realisations').scrollIntoView();const b=rea.querySelector('[data-i="'+i+'"]');b&&b.click();})();
